@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tmcloud-martinez-legal-martinez-legal-firm-profile-page.onrender.com/sitemap.xml
